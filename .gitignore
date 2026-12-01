@@ -1,0 +1,6 @@
+# zx5y-d922c5
+*.log
+*.luac
+.DS_Store
+Thumbs.db
+luac.out
